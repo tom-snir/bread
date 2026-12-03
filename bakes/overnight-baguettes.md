@@ -10,10 +10,11 @@
 
 **Humidity:** 83%
 
-**Notes:** Dough was fine. Cold day yesterday (about 16°C outside). Went into the oven a little underfermented and got a crazy rise and nice ears: they look almost like ice cream scoops.
+**Notes:** Dough was fine. Cold day yesterday (about 16°C outside). Went into the oven a little underfermented and got a crazy rise and nice ears: they look almost like ice cream scoops. The bread was great: best gluten development I've noticed. I could squash a whole one flat and it sprang back. Crumb very open and irregular, with glossy, stretchy walls.
 
 ![photo](../photos/overnight-baguettes/2026-12-03-190900-1.jpg)
 ![photo](../photos/overnight-baguettes/2026-12-03-190900-2.jpg)
+![photo](../photos/overnight-baguettes/2026-12-03-190900-3.jpg)
 
 ## 2026-11-25
 
