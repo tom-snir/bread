@@ -1,5 +1,22 @@
 # Poolish Bread — bake log
 
+## 2026-12-05
+
+**Changes from the recipe:** 150 g of the final-dough flour was Shtibel 80; 380 g water in the final dough instead of 360 g (about 72.5% hydration instead of 70%); 3 sets of folds
+
+**Flour type:** Final dough: 150 g Shtibel 80 + 450 g Tamanini Manitoba Tipo 0. Poolish flour unknown.
+
+**Times:** Poolish about 14 hours (cold kitchen). About 3 hours from mixing to shaping (1 h of folds, 1 h 45 min more bulk, 15 min pre-shape and shape). Baked 40 min.
+
+**Outdoor temp:** 14°C
+
+**Humidity:** 85%
+
+**Notes:** Dough was very soft after mixing; folds helped but it stayed sticky and very extensible. Floured heavily to get a tight shape. Again no ear. Maybe a better rise than last time, but still not good. The bottom curves up.
+
+![photo](../photos/poolish-bread/2026-12-05-095830-1.jpg)
+![photo](../photos/poolish-bread/2026-12-05-095830-2.jpg)
+
 ## 2026-11-28
 
 **Changes from the recipe:** 375 g water in the final dough instead of 360 g (about 72% hydration instead of 70%)
