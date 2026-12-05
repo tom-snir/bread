@@ -12,10 +12,11 @@
 
 **Humidity:** 85%
 
-**Notes:** Dough was very soft after mixing; folds helped but it stayed sticky and very extensible. Again no ear. Maybe a better rise than last time, but still not good. The bottom curves up.
+**Notes:** Dough was very soft after mixing; folds helped but it stayed sticky and very extensible. Again no ear. Maybe a better rise than last time, but still not good. The bottom curves up. Tastes great; crumb looks good.
 
 ![photo](../photos/poolish-bread/2026-12-05-095830-1.jpg)
 ![photo](../photos/poolish-bread/2026-12-05-095830-2.jpg)
+![photo](../photos/poolish-bread/2026-12-05-095830-3.jpg)
 
 ## 2026-11-28
 
