@@ -6,7 +6,7 @@
 
 **Flour type:** Final dough: 150 g Shtibel 80 + 450 g Tamanini Manitoba Tipo 0. Poolish flour unknown.
 
-**Times:** Poolish about 14 hours (cold kitchen). About 3 hours from mixing to shaping (1 h of folds, 1 h 45 min more bulk, 15 min pre-shape and shape). Baked 40 min.
+**Times:** Poolish about 14 hours (cold kitchen). About 3 hours from mixing to shaping (1 h of folds, 1 h 45 min more bulk, 15 min pre-shape and shape). Cold retard about 21 hours (noon to 9:00). Baked 40 min.
 
 **Outdoor temp:** 14°C
 
