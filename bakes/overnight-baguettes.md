@@ -1,5 +1,19 @@
 # Baguettes — bake log
 
+## 2026-12-07
+
+**Changes from the recipe:** Shaped as 4 small loaves instead of demi-baguettes, a little longer than on 6 Dec.
+
+**Flour type:** Kemah HaAretz T65 for baguette ("Wheat Flour T65 Millesime", yellow bag, product 5014). A separate batch from 6 Dec, mixed the evening before. Same flour.
+
+**Outdoor temp:** 15°C
+
+**Humidity:** 65%
+
+**Notes:** No ear like 6 Dec. Next time: spritz the loaves with water after loading them into the oven.
+
+![photo](../photos/overnight-baguettes/2026-12-07-171336-1.jpg)
+
 ## 2026-12-06
 
 **Changes from the recipe:** Shaped as 4 small loaves instead of demi-baguettes.
