@@ -1,5 +1,20 @@
 # Baguettes — bake log
 
+## 2026-12-06
+
+**Changes from the recipe:** Shaped as 4 small loaves instead of demi-baguettes.
+
+**Flour type:** Kemah HaAretz T65 for baguette ("Wheat Flour T65 Millesime", yellow bag, product 5014). Not the T65 Traditional.
+
+**Outdoor temp:** 14°C
+
+**Humidity:** 86%
+
+**Notes:** Not as good as the 3 Dec bake. Shaping was more difficult and the flavour was off. The likely cause is the flour. Its label lists wheat flour, wheat gluten, wheat malt, enzymes and a flour improver (ascorbic acid). The T65 Traditional (purple bag, product 5016) has only wheat flour, wheat gluten and enzymes: no malt, no ascorbic acid. Per 100 g: protein 12 g in both; fibre 3 g vs 4.3 g; fat 2.0 g vs 0.7 g (Millesime vs Traditional). Avoid this flour in future and use the T65 Traditional.
+
+![photo](../photos/overnight-baguettes/2026-12-06-141132-1.jpg)
+![photo](../photos/overnight-baguettes/2026-12-06-141132-2.jpg)
+
 ## 2026-12-03
 
 **Changes from the recipe:** Shaped as 4 small bâtards (mini loaves, like Brötchen) instead of demi-baguettes.
