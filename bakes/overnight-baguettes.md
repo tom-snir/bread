@@ -2,7 +2,7 @@
 
 ## 2026-12-07
 
-**Changes from the recipe:** Shaped as 4 small loaves instead of demi-baguettes, a little longer than on 6 Dec.
+**Changes from the recipe:** Shaped as 4 petits bâtards instead of demi-baguettes, a little longer than on 6 Dec.
 
 **Flour type:** Kemah HaAretz T65 for baguette ("Wheat Flour T65 Millesime", yellow bag, product 5014). A separate batch from 6 Dec, mixed the evening before. Same flour.
 
@@ -16,7 +16,7 @@
 
 ## 2026-12-06
 
-**Changes from the recipe:** Shaped as 4 small loaves instead of demi-baguettes.
+**Changes from the recipe:** Shaped as 4 petits bâtards instead of demi-baguettes.
 
 **Flour type:** Kemah HaAretz T65 for baguette ("Wheat Flour T65 Millesime", yellow bag, product 5014). Not the T65 Traditional.
 
@@ -31,7 +31,7 @@
 
 ## 2026-12-03
 
-**Changes from the recipe:** Shaped as 4 small bâtards (mini loaves, like Brötchen) instead of demi-baguettes.
+**Changes from the recipe:** Shaped as 4 petits bâtards (mini loaves, like Brötchen) instead of demi-baguettes.
 
 **Flour type:** T65 (I think)
 
