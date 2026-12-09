@@ -1,5 +1,20 @@
 # Ciabatta — bake log
 
+## 2026-12-09
+
+**Flour type:** Caputo Cuoco (red bag)
+
+**Times:** Final proof close to 2 hours (cold day). Baked 10 minutes at 230°C with steam, then 14 minutes at 240°C without steam (24 minutes total).
+
+**Outdoor temp:** 12°C
+
+**Humidity:** 78%
+
+**Notes:** Better shaping and a better rise than last time. Still not square, but good enough for me.
+
+![photo](../photos/overnight-ciabatta/2026-12-09-181400-1.jpg)
+![photo](../photos/overnight-ciabatta/2026-12-09-181400-2.jpg)
+
 ## 2026-12-08
 
 **Flour type:** Caputo Cuoco (red bag)
