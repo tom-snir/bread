@@ -83,6 +83,8 @@ a { color: var(--accent); }
   border-radius: var(--radius);
   background: var(--panel);
 }
+/* No clip: keep it hidden (display: block above would otherwise show an empty box) */
+#video[hidden] { display: none; }
 
 /* Inputs: 16px font stops phones from zooming in on focus */
 input, textarea, button { font: inherit; font-size: 16px; }
