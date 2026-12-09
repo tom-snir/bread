@@ -10,10 +10,11 @@
 
 **Humidity:** 78%
 
-**Notes:** Better shaping and a better rise than last time. Still not square, but good enough for me.
+**Notes:** Better shaping and a better rise than last time. Still not square, but good enough for me. The crumb was a little worse than I thought: the bubbles are not very big.
 
 ![photo](../photos/overnight-ciabatta/2026-12-09-181400-1.jpg)
 ![photo](../photos/overnight-ciabatta/2026-12-09-181400-2.jpg)
+![photo](../photos/overnight-ciabatta/2026-12-09-183849-3.jpg)
 
 ## 2026-12-08
 
