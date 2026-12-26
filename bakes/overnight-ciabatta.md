@@ -1,5 +1,20 @@
 # Ciabatta — bake log
 
+## 2026-12-26
+
+**Changes from the recipe:** 400 g water instead of 390 g. Divided into 6 pieces instead of 4.
+
+**Times:** Went by the size and feel of the dough rather than the clock. Baked for 26 minutes.
+
+**Outdoor temp:** 17°C
+
+**Humidity:** 77%
+
+**Notes:** Pushed the water up, but my handling wasn't very good. Not sure 26 minutes in the oven was enough.
+
+![photo](../photos/overnight-ciabatta/2026-12-26-114044-1.jpg)
+![photo](../photos/overnight-ciabatta/2026-12-26-114048-2.jpg)
+
 ## 2026-12-09
 
 **Flour type:** Caputo Cuoco (red bag)
