@@ -8,5 +8,6 @@
   { "file": "challah", "title": "Challah" },
   { "file": "pizza", "title": "Pizza" },
   { "file": "zopf-rolls", "title": "Zopf Rolls" },
-  { "file": "overnight-ciabatta", "title": "Ciabatta" }
+  { "file": "overnight-ciabatta", "title": "Ciabatta" },
+  { "file": "bialys", "title": "Bialys" }
 ]
