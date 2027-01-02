@@ -1,5 +1,20 @@
 # Poolish Bread — bake log
 
+## 2027-01-02
+
+**Changes from the recipe:** 200 g of the final-dough flour was Shtibel 80; 380 g water in the final dough instead of 360 g (about 72.5% hydration instead of 70%)
+
+**Flour type:** Poolish: 200 g Pivetti bread flour. Final dough: 200 g Shtibel 80 + 400 g Pivetti bread flour.
+
+**Outdoor temp:** 13°C
+
+**Humidity:** 62%
+
+**Notes:** Good rise, but again no ear, which annoys me. I am clearly doing something wrong.
+
+![photo](../photos/poolish-bread/2027-01-02-124424-1.jpg)
+![photo](../photos/poolish-bread/2027-01-02-124435-2.jpg)
+
 ## 2026-12-05
 
 **Changes from the recipe:** 150 g of the final-dough flour was Shtibel 80; 380 g water in the final dough instead of 360 g (about 72.5% hydration instead of 70%); 3 sets of folds
