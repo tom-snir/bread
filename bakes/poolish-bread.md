@@ -10,10 +10,11 @@
 
 **Humidity:** 62%
 
-**Notes:** Good rise, but again no ear, which annoys me. I am clearly doing something wrong.
+**Notes:** Good rise, but again no ear, which annoys me. I am clearly doing something wrong. Crumb was good in general, I think, though not as uniform throughout the bread as in the photo.
 
 ![photo](../photos/poolish-bread/2027-01-02-124424-1.jpg)
 ![photo](../photos/poolish-bread/2027-01-02-124435-2.jpg)
+![photo](../photos/poolish-bread/2027-01-02-151529-3.jpg)
 
 ## 2026-12-05
 
